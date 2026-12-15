@@ -9,22 +9,16 @@ authors:
     email: john@ikailo.com
     orcid: "https://orcid.org/0009-0002-0150-4027"
     affiliation: "Ikailo Inc."
-    city: Whitby
-    region: Ontario
-    country: CA
 repository-code: "https://github.com/Agience/entroptics-infer"
 url: "https://agience.ai"
 license: AGPL-3.0-only
-version: 0.1.0
+version: 0.1.1
 doi: "10.5281/zenodo.24143174"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24143174"
-    description: "Concept DOI - all versions of this work; resolves to the newest release."
-  - type: doi
-    value: "10.5281/zenodo.24143175"
-    description: "Version DOI - v0.1.0."
-date-released: 2026-11-11
+    description: "Concept DOI: all versions"
+date-released: 2026-12-04
 keywords:
   - neurosymbolic
   - inference
@@ -34,7 +28,7 @@ keywords:
   - relational learning
   - permutation null
   - parameter-free
-  - entroptics
+  - Entroptics
   - mantle
 references:
   - type: software

@@ -2,7 +2,7 @@
 name = "entroptics-infer"
 license = "AGPL-3.0-only"
 license-files = ["LICENSE", "NOTICE", "COMMERCIAL_LICENSE.md", "PATENTS.md"]
-version = "0.1.0"
+version = "0.1.1"
 description = "Inference from a corpus's live geometry: attention weights measured from relational structure at read time, with no trained model and no fitted constant."
 readme = "README.md"
 requires-python = ">=3.11"

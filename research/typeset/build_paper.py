@@ -54,7 +54,7 @@ FILTER = HERE / "arxiv-twocolumn.lua"
 
 AUTHOR = {
     "author-name": "Ikailo John Sessford",
-    "author-affiliation": "Ikailo Inc., Whitby, Ontario, Canada",
+    "author-affiliation": "Ikailo Inc.",
     "author-email": "john@ikailo.com",
 }
 AUTHOR_MARK = "Sessford"

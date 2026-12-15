@@ -1,6 +1,6 @@
 # Inference without trained weights
 
-**Ikailo John Sessford** · Ikailo Inc., Whitby, Ontario, Canada · Agience  
+**Ikailo John Sessford**, Ikailo Inc.  
 ORCID [0009-0002-0150-4027](https://orcid.org/0009-0002-0150-4027)
 
 *Pre-print. November 2026.*
